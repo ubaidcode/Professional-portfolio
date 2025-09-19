@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ubaid ullah</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<style>
+  .rr ::after {
+  content: " to login";
+}
+</style>
+  </head>
+<body style="
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  background-size: 200% 200%;
+  animation: bgMove 6s ease infinite alternate;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+">
+
+<!-- Login Box -->
+<div style="
+  width: 90%;
+  max-width: 400px;
+  padding: 40px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.3), 0 0 60px rgba(0, 255, 255, 0.2);
+  animation: bounceFade 1s ease-out, glowPulse 4s ease-in-out infinite;
+">
+
+  <h2 style="
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    text-shadow: 0 0 5px #00ffe0;
+  ">
+    Welcome Back 👋
+  </h2>
+
+  <form>
+
+    <label style="color: #ddd; font-size: 14px;">Email</label>
+    <input type="email" name="email" required style="
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0 20px 0;
+      border: none;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.1);
+      color: white;
+      outline: none;
+    ">
+
+    <label style="color: #ddd; font-size: 14px;">Password</label>
+    <div style="position: relative;">
+      <input type="password" id="password" required style="
+        width: 100%;
+        padding: 12px;
+        padding-right: 40px;
+        margin: 8px 0 25px 0;
+        border: none;
+        border-radius: 10px;
+        background: rgba(255,255,255,0.1);
+        color: white;
+        outline: none;
+      ">
+      <button type="button" onclick="togglePassword()" id="toggleBtn" style="
+        position: absolute;
+        right: 17px;
+        top: 39%;
+        transform: translateY(-50%);
+        background: none;
+        border: none;
+        color: #00ffe0;
+        font-size: 18px;
+        cursor: pointer;
+      ">👁️</button>
+    </div>
+
+    <a href="Signup.html" target="_blank" onclick="looo()" style="text-decoration: none;" >
+        <input href="index.html" type="submit" class="rr" style="
+
+          width: 100%;
+          padding: 12px;
+          border: none;
+          border-radius: 10px;
+          background: #00ffe0;
+          color: #000;
+          font-size: 16px;
+          font-weight: bold;
+          letter-spacing: 1px;
+          cursor: pointer;
+          transition: 0.3s;
+          box-shadow: 0 0 10px #00ffe0, 0 0 20px #00ffe0;
+        "
+        onmouseover="this.style.boxShadow='0 0 25px #00ffe0, 0 0 50px #00ffe0'"
+        onmouseout="this.style.boxShadow='0 0 10px #00ffe0, 0 0 20px #00ffe0'">
+          
+    </input>
+      </a>
+
+    <center><h5 style="color: white; margin: 20px 0;">Or</h5></center>
+
+    <!-- ✅ Updated Sign-Up Button with index.html Link -->
+    <div>
+      <a href="Signup.html" style="text-decoration: none;">
+        <button type="button" style="
+          width: 100%;
+          padding: 12px;
+          border: none;
+          border-radius: 10px;
+          background: #00ffe0;
+          color: #000;
+          font-size: 16px;
+          font-weight: bold;
+          letter-spacing: 1px;
+          cursor: pointer;
+          transition: 0.3s;
+          box-shadow: 0 0 10px #00ffe0, 0 0 20px #00ffe0;
+        "
+        onmouseover="this.style.boxShadow='0 0 25px #00ffe0, 0 0 50px #00ffe0'"
+        onmouseout="this.style.boxShadow='0 0 10px #00ffe0, 0 0 20px #00ffe0'">
+          Sign Up
+        </button>
+      </a>
+
+<center><h5 style="color: white; margin: 20px 0;">Or</h5></center>
+       <a href="index.html" style="text-decoration: none;">
+        <button   type="button" style="
+          width: 100%;
+          padding: 12px;
+          border: none;
+          border-radius: 10px;
+          background: #00ffe0;
+          color: #000;
+          font-size: 16px;
+          font-weight: bold;
+          letter-spacing: 1px;
+          cursor: pointer;
+          transition: 0.3s;
+          box-shadow: 0 0 10px #00ffe0, 0 0 20px #00ffe0;
+        "
+        onmouseover="this.style.boxShadow='0 0 25px #00ffe0, 0 0 50px #00ffe0'"
+        onmouseout="this.style.boxShadow='0 0 10px #00ffe0, 0 0 20px #00ffe0'">
+          Back to home
+        </button>
+      </a>
+    </div>
+
+  </form>
+</div>
+
+<!-- Toggle Password JS -->
+<script>
+function togglePassword() {
+  const input = document.getElementById("password");
+  const btn = document.getElementById("toggleBtn");
+  if (input.type === "password") {
+    input.type = "text";
+    btn.textContent = "🙈";
+  } else {
+    input.type = "password";
+    btn.textContent = "👁️";
+  }
+}
+</script>
+
+<!-- Animations -->
+<style>
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+@keyframes bounceFade {
+  0% {
+    opacity: 0;
+    transform: scale(0.8) translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes glowPulse {
+  0% {
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.3), 0 0 60px rgba(0, 255, 255, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(0, 255, 255, 0.6), 0 0 80px rgba(0, 255, 255, 0.4);
+  }
+  100% {
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.3), 0 0 60px rgba(0, 255, 255, 0.2);
+  }
+}
+</style>
+
+<script>
+  function looo() {
+    alert("Thank you for logging in")
+}
+</script>
+
+</body>
+</html>

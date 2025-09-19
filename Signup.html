@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign-Up</title>
+</head>
+<body style="margin:0; font-family:'Segoe UI', sans-serif; height:100vh; display:flex; align-items:center; justify-content:center; overflow:hidden;
+background: linear-gradient(-45deg, #1abc9c, #8e44ad, #3498db, #e74c3c);
+background-size: 400% 400%;
+animation: gradientBG 12s ease infinite;">
+
+  <form style="
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 30px rgba(0,0,0,0.4);
+    width: 350px;
+    animation: slideUp 1.5s ease, fadeInForm 2s ease forwards;
+    transition: transform 0.3s ease;
+    text-align: center;
+    position: relative;
+    border: 1px solid rgba(255,255,255,0.3);
+  " onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">
+
+    <div style="font-size: 60px; color: white; animation: popIn 1.2s ease;">🔐</div>
+
+    <h2 style="
+      margin-bottom: 30px;
+      color: white;
+      font-weight: bold;
+      animation: bounceIn 1s ease;
+    ">Sign Up</h2>
+
+    <!-- Name -->
+     
+    
+     <div style="position:relative; margin-bottom: 20px; animation: fadeField 1s ease forwards; animation-delay: 0.3s; opacity:0;">
+      <p>Full Name</p>
+      <input type="text" required style="
+        width: 100%;
+        padding: 14px 12px;
+        border: none;
+        border-radius: 10px;
+        background: rgba(255,255,255,0.8);
+        font-size: 14px;
+        outline: none;
+        transition: all 0.3s;
+      " onfocus="this.style.boxShadow='0 0 10px #8e44ad'" onblur="this.style.boxShadow='none'">
+      <label style="
+        position: absolute;
+        top: 50%;
+        left: 12px;
+        transform: translateY(-50%);
+        pointer-events: none;
+        transition: 0.3s;
+        color: #666;
+      "></label>
+    </div>
+
+    <!-- Email -->
+     
+    <div style="position:relative; margin-bottom: 20px; animation: fadeField 1s ease forwards; animation-delay: 0.5s; opacity:0;">
+     <p>Email</p>
+     <input type="email" required style="
+        width: 100%;
+        padding: 14px 12px;
+        border: none;
+        border-radius: 10px;
+        background: rgba(255,255,255,0.8);
+        font-size: 14px;
+        outline: none;
+        transition: all 0.3s;
+      " onfocus="this.style.boxShadow='0 0 10px #8e44ad'" onblur="this.style.boxShadow='none'">
+      <label style="
+        position: absolute;
+        top: 50%;
+        left: 12px;
+        transform: translateY(-50%);
+        pointer-events: none;
+        transition: 0.3s;
+        color: #666;
+      "></label>
+    </div>
+
+    <!-- Password -->
+
+    
+    <div style="position:relative; margin-bottom: 20px; animation: fadeField 1s ease forwards; animation-delay: 0.7s; opacity:0;">
+      <p>Password</p>
+      <input id="password" type="password" required style="
+        width: 92%;
+        padding: 14px 40px 14px 12px;
+        border: none;
+        border-radius: 10px;
+        background: rgba(255,255,255,0.8);
+        font-size: 14px;
+        outline: none;
+        transition: all 0.3s;
+      " onfocus="this.style.boxShadow='0 0 10px #8e44ad'" onblur="this.style.boxShadow='none'">
+      <label style="
+        position: absolute;
+        top: 50%;
+        left: 12px;
+        transform: translateY(-50%);
+        pointer-events: none;
+        transition: 0.3s;
+        color: #666;
+      "></label>
+      <span onclick="togglePassword()" style="
+        position:absolute;
+        right:-5px;
+        top:72%;
+        transform:translateY(-50%);
+        cursor:pointer;
+        font-size:18px;
+        color:#555;
+      ">👁️</span>
+    </div>
+   <a href="index.html" style="text-decoration: none;">
+        <button type="button" style="
+          width: 100%;
+      padding: 14px;
+      background: #8e44ad;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      margin-top: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+      animation: fadeField 1s ease forwards;
+      animation-delay: 1s;
+      opacity: 0;
+        "
+        onmouseover="this.style.boxShadow='0 0 25px #00ffe0, 0 0 50px #00ffe0'"
+        onmouseout="this.style.boxShadow='0 0 10px #00ffe0, 0 0 20px #00ffe0'">
+          Sign-up
+        </button>
+
+
+
+
+   </a>
+
+
+
+    <!-- Button -->
+   <a href="login.html" style="text-decoration: none;">
+        <button type="button" style="
+          width: 100%;
+      padding: 14px;
+      background: #8e44ad;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      margin-top: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+      animation: fadeField 1s ease forwards;
+      animation-delay: 1s;
+      opacity: 0;
+        "
+        onmouseover="this.style.boxShadow='0 0 25px #00ffe0, 0 0 50px #00ffe0'"
+        onmouseout="this.style.boxShadow='0 0 10px #00ffe0, 0 0 20px #00ffe0'">
+          log-in
+        </button>
+
+
+
+
+   </a>
+<br>
+
+<a href="index.html" style="text-decoration: none;">
+        <button type="button" style="
+          width: 100%;
+      padding: 14px;
+      background: #8e44ad;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      margin-top: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+      animation: fadeField 1s ease forwards;
+      animation-delay: 1s;
+      opacity: 0;
+        "
+        onmouseover="this.style.boxShadow='0 0 25px #00ffe0, 0 0 50px #00ffe0'"
+        onmouseout="this.style.boxShadow='0 0 10px #00ffe0, 0 0 20px #00ffe0'">
+          Back to home
+        </button>
+
+
+
+
+   </a>
+  </form>
+
+  <!-- CSS Animations -->
+  <style>
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(100px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeInForm {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeField {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes bounceIn {
+      0% { transform: scale(0.8); opacity: 0; }
+      60% { transform: scale(1.1); opacity: 1; }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.5) rotate(-90deg); }
+      100% { opacity: 1; transform: scale(1) rotate(0deg); }
+    }
+  </style>
+
+  <!-- Password Toggle Script -->
+  <script>
+    function togglePassword() {
+      const pass = document.getElementById("password");
+      pass.type = pass.type === "password" ? "text" : "password";
+    }
+  </script>
+
+</body>
+</html>
+</body>
+</html>
